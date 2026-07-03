@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Model Insights - Census Income Predictor</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+
+    <div class="background-glow"></div>
+
+    <div class="container">
+        <header class="page-header">
+            <span class="eyebrow">Model Diagnostics</span>
+            <h1>Model Insights</h1>
+            <p class="subtitle">A look under the hood at how this predictor was built and evaluated</p>
+        </header>
+
+        <button id="show-importance-btn" class="secondary-btn">View Feature Importance</button>
+        <div id="importance-card" class="glass-card hidden">
+            <h3 class="importance-title">What drives this model's predictions?</h3>
+            <div id="importance-chart"></div>
+        </div>
+
+        <button id="show-comparison-btn" class="secondary-btn">View Model Comparison</button>
+        <div id="comparison-card" class="glass-card hidden">
+            <h3 class="importance-title">Logistic Regression vs Random Forest</h3>
+            <div id="comparison-table"></div>
+        </div>
+
+       <a href="/" class="secondary-btn nav-btn">← Back to Predictor</a>
+    </div>
+
+    <footer class="footer">
+        <div class="footer-content">
+            <h2>📊 Census Income Predictor</h2>
+            <p>
+                Developed by <strong>Shaik Raza</strong>
+            </p>
+            <p>
+                B.Tech Information Technology | Chaitanya Bharathi Institute of Technology
+            </p>
+            <div class="footer-line"></div>
+            <p class="copyright">
+                © 2026 Census Income Predictor. All Rights Reserved.
+            </p>
+        </div>
+    </footer>
+
+    <script src="{{ url_for('static', filename='js/insights.js') }}"></script>
+</body>
+</html>
